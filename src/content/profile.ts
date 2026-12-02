@@ -70,7 +70,7 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    name: "Orator By Corenator | Voice Teleprompter",
+    name: "Orator By Corenator",
     slug: "orator-voice-teleprompter",
     year: "2026",
     blurb:
