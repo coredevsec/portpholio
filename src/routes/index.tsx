@@ -269,13 +269,13 @@ function Portfolio() {
                     </h1>
                   </div>
                   <p className="hero-headline hero-headline-desktop mt-1 text-[10px] leading-snug text-muted-foreground sm:text-sm md:mt-2 md:text-base">
-                    <span>Product Engineer&nbsp;·&nbsp;Founder Corenator&nbsp;·&nbsp;AI speech</span>
+                    <span>Product Engineer&nbsp;·&nbsp;Founder, Corenator&nbsp;·&nbsp;AI speech</span>
                     <span>coach&nbsp;·&nbsp;TypeScript, Next.js, Flutterwave&nbsp;·&nbsp;IT</span>
                     <span>Support&nbsp;·&nbsp;Java&nbsp;·&nbsp;Python&nbsp;·&nbsp;Linux &amp;</span>
                     <span>Networking&nbsp;·&nbsp;Aspiring Software Engineer</span>
                   </p>
                   <p className="hero-headline hero-headline-mobile mt-1 text-[10px] leading-snug text-muted-foreground">
-                    <span>Product Engineer · Founder</span>
+                    <span>Product Engineer · Founder,</span>
                     <span>Corenator · AI speech coach</span>
                     <span>TypeScript · Next.js</span>
                     <span>Flutterwave · IT Support</span>
