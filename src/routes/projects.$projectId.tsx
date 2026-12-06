@@ -6,18 +6,7 @@ import { ToolBadge } from "@/components/ToolBadge";
 import { projects, profile } from "@/content/profile";
 
 export const Route = createFileRoute("/projects/$projectId")({
-  head: ({ params }) => {
-    const project = projects.find((item) => item.slug === params.projectId);
-    return {
-      meta: [
-        { title: project ? `${project.name} | ${profile.name}` : `Project | ${profile.name}` },
-        {
-          name: "description",
-          content: project?.blurb ?? `Project details for ${profile.name}.`,
-        },
-      ],
-    };
-  },
+  head: () => ({ meta: [] }),
   component: ProjectPage,
 });
 

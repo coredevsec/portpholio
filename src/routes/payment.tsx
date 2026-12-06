@@ -4,12 +4,7 @@ import { ArrowLeft, CreditCard, Mail } from "lucide-react";
 import { profile } from "@/content/profile";
 
 export const Route = createFileRoute("/payment")({
-  head: () => ({
-    meta: [
-      { title: `Payment methods · ${profile.name}` },
-      { name: "description", content: `Payment methods for products from ${profile.name}.` },
-    ],
-  }),
+  head: () => ({ meta: [] }),
   component: PaymentPage,
 });
 

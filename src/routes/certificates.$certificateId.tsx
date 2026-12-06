@@ -4,20 +4,7 @@ import { ArrowLeft, ExternalLink } from "lucide-react";
 import { certificates, profile } from "@/content/profile";
 
 export const Route = createFileRoute("/certificates/$certificateId")({
-  head: ({ params }) => {
-    const certificate = certificates.find((item) => item.slug === params.certificateId);
-    return {
-      meta: [
-        { title: certificate ? `${certificate.name} | ${profile.name}` : `Certificate | ${profile.name}` },
-        {
-          name: "description",
-          content: certificate
-            ? `View ${certificate.name}, issued by ${certificate.issuer}.`
-            : `Certificate viewer for ${profile.name}.`,
-        },
-      ],
-    };
-  },
+  head: () => ({ meta: [] }),
   component: CertificatePage,
 });
 

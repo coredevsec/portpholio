@@ -171,22 +171,7 @@ function DocButton({
 
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: `${profile.name} · 3D Portfolio` },
-      {
-        name: "description",
-        content: `Interactive 3D portfolio of ${profile.name}: projects with image and video showcases, experience, skills, education and certifications.`,
-      },
-      { property: "og:title", content: `${profile.name} · 3D Portfolio` },
-      {
-        property: "og:description",
-        content: `Interactive 3D showcase of the work, experience and credentials of ${profile.name}.`,
-      },
-      { property: "og:type", content: "profile" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => ({ meta: [] }),
   component: Portfolio,
 });
 

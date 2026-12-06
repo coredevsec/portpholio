@@ -4,15 +4,7 @@ import { ArrowLeft, Maximize2 } from "lucide-react";
 import { profile } from "@/content/profile";
 
 export const Route = createFileRoute("/logo")({
-  head: () => ({
-    meta: [
-      { title: `${profile.name} Logo` },
-      {
-        name: "description",
-        content: `View the ${profile.name} logo in a dedicated image viewer.`,
-      },
-    ],
-  }),
+  head: () => ({ meta: [] }),
   component: LogoPage,
 });
 
